@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    h1{
+        text-align: center;
+        color: #fff;
+        background-color: rgb(24, 52, 207);
+        padding: 20px 10px;  
+        border-radius: 10px;
+    
+    }
+    form {
+        max-width: 300px;
+        margin: auto;
+        border: 1px solid #1990be;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column; 
+    }
+    label {
+        display: inline-block;
+        width: 100px;
+        margin-bottom: 10px;
+    }
+    input[type="text"], input[type="email"], input[type="password"] {
+        width: 100%;
+        padding: 5px;
+        margin-bottom: 10px;
+        outline: none;
+
+        border: none;
+        border-bottom: 1px solid #ccc;
+    }
+    input[type="submit"] {
+        padding: 10px 15px;
+        background-color: #0be087;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: all 0.4s ease;
+
+    }
+    input[type="submit"]:hover {
+        background-color: #0ea9cf;
+    }
+</style>
+<body>
+    <h1>Login To Our Program</h1>
+    <form action="login.php" method="POST" enctype="multipart/form-data">
+        <label for="username"><strong>Username</strong></label>
+        <input type="text" id="username" name="username"  placeholder="Name" required><br><br>
+        <label for="Email"><strong>Email:</strong></label>
+        <input type="email" name="email" id="email" placeholder="Email" required><br><br>
+        <label for="password"><strong>Password:</strong></label>
+        <input type="password" id="password" name="password"  placeholder="Password"  required><br><br>
+
+
+   
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>
